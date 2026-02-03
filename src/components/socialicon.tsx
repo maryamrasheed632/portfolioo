@@ -8,7 +8,7 @@ export default function SocialIcons() {
     <div className="flex space-x-6 mt-4 justify-center">
       {/* Facebook */}
       <a
-        href="https://www.facebook.com/yourprofile"
+        href="https://www.facebook.com/share/p/1DBNLziRQL/"
         target="_blank"
         rel="noopener noreferrer"
         className="text-blue-600 hover:text-blue-800 text-2xl"
@@ -18,7 +18,7 @@ export default function SocialIcons() {
 
       {/* LinkedIn */}
       <a
-        href="https://www.linkedin.com/in/yourprofile"
+        href="https://www.linkedin.com/in/maryam-rasheed-b17837311"
         target="_blank"
         rel="noopener noreferrer"
         className="text-blue-700 hover:text-blue-900 text-2xl"
@@ -28,7 +28,7 @@ export default function SocialIcons() {
 
       {/* TikTok */}
       <a
-        href="https://www.tiktok.com/@yourprofile"
+        href="https://www.tiktok.com/@maryam.rasheed459"
         target="_blank"
         rel="noopener noreferrer"
         className="text-black hover:text-gray-700 text-2xl"
